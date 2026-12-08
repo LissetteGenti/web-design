@@ -85,3 +85,40 @@ line-height: normal;}
     font-size: 20px;
     color:#9B9879 
 }
+
+footer{
+    color: #EDE7DB;
+    background-color: #6A6A53;
+    .container{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+
+    }
+
+    ul{
+        margin-bottom: 32px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    li{
+        padding: 0px 15px;
+        margin-bottom: 16px;
+
+
+    }
+    a{
+        font-size: 14px;
+        font-weight: 500;
+        color:#EDE7DB
+
+    }
+    p{
+        text-align: center;
+        text-decoration: none;
+    }
+
+
+}
