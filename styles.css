@@ -1,6 +1,7 @@
 body{
    background: #EDE7DB; 
    margin: 0;
+   font-family: Anaheim,Kodchasan,Lato,Antic Didone;
 }
 h2{
     color: #9B9879;
@@ -52,3 +53,35 @@ font-style: normal;
 font-weight: 800;
 line-height: normal;}
 
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:  #EDE7DB; 
+    color:#9B9879;
+    padding: 15px 30px;
+}
+
+.nav-links{
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    color:#9B9879;
+    text-decoration: none;
+
+}
+
+.nav-links a:hover {
+    color: #6B6953;
+}
+
+.logo{
+    font-weight: 800;
+    font-size: 20px;
+    color:#9B9879 
+}
