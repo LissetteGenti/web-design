@@ -4,13 +4,10 @@
 			"path": "."
 		},
 		{
-			"path": "."
-		},
-		{
-			"path": "."
-		},
-		{
-			"path": "."
+			"path": "../../bootsrap for web design"
 		}
-	]
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "web design"
+	}
 }
