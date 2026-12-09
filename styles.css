@@ -1,6 +1,7 @@
 body{
    background: #EDE7DB; 
    margin: 0;
+   font-family: Anaheim,Kodchasan,Lato,Antic Didone;
 }
 h2{
     color: #9B9879;
@@ -42,40 +43,85 @@ font-style: normal;
 font-weight: 700;
 line-height: normal;}
 
-.bold{color: #9B9879;
+.bold{color: #EDE7DB;
 text-align: center;
 -webkit-text-stroke-width: 1px;
 -webkit-text-stroke-color: rgba(0, 0, 0, 0.00);
 font-family: Anaheim,Kodchasan,Lato,Antic Didone;
-font-size: 20px;
+font-size: 16px;
 font-style: normal;
 font-weight: 800;
 line-height: normal;}
 
 .navbar{
     display: flex;
-    justify-content: space-between; 
+    justify-content: space-between;
     align-items: center;
-    background-color: #EDE7DB;
-    color:  #9B9879;
+    background-color:  #EDE7DB; 
+    color:#9B9879;
     padding: 15px 30px;
 }
-.navlinks{
+
+.nav-links{
     list-style: none;
     display: flex;
     gap: 25px;
     margin: 0;
     padding: 0;
 }
-.nav-links a{
+
+.nav-links a {
     color:#9B9879;
     text-decoration: none;
 
 }
-.nav-links a:hover{
-    color:#9b9879d0
+
+.nav-links a:hover {
+    color: #6B6953;
 }
+
 .logo{
     font-weight: 800;
-    
+    font-size: 20px;
+    color:#9B9879 
 }
+
+footer{
+    color: #EDE7DB;
+    background-color: #6A6A53;
+    .container{
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+
+
+    }
+
+    ul{
+        margin-bottom: 32px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    li{
+        padding: 0px 15px;
+        margin-bottom: 16px;
+
+
+    }
+    a{
+        font-size: 14px;
+        font-weight: 500;
+        color:#EDE7DB
+
+    }
+    p{  
+        color:#EDE7DB;
+        font-size: 16px;
+        text-align: center;
+        text-decoration: none;
+    }
+
+
+}
+
