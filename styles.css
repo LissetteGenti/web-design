@@ -3,17 +3,6 @@ body{
    margin: 0;
    font-family: Anaheim,Kodchasan,Lato,Antic Didone;
 }
-h2{
-    color: #9B9879;
-text-align: center;
--webkit-text-stroke-width: 1px;
--webkit-text-stroke-color: rgba(0, 0, 0, 0.00);
-font-family: Anaheim,Kodchasan,Lato,Antic Didone;
-font-size: 20px;
-font-style: normal;
-font-weight: 400;
-line-height: normal;
-}
 
 h1{color: #4D342D;
 text-align: center;
@@ -33,15 +22,6 @@ font-style: normal;
 font-weight: 400;
 line-height: normal;}
 
-h3{color: #9B9879;
-text-align: center;
--webkit-text-stroke-width: 1px;
--webkit-text-stroke-color: rgba(0, 0, 0, 0.00);
-font-family: Anaheim,Kodchasan,Lato,Antic Didone;
-font-size: 20px;
-font-style: normal;
-font-weight: 700;
-line-height: normal;}
 
 .bold{color: #EDE7DB;
 text-align: center;
@@ -57,7 +37,7 @@ line-height: normal;}
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color:  #EDE7DB; 
+    background-color:  #ede7db; 
     color:#9b9879;
     padding: 15px 30px;
 }
@@ -135,5 +115,7 @@ footer{
     font-weight:800;
 }
 
-
+.reflection{
+    
+}
 
