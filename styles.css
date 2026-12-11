@@ -51,7 +51,7 @@ p{color: #4D342D;
     padding: 0;
 }
 
-.nav-links a {
+.nav-link {
     color:#9B9879;
     text-decoration: none;
 
@@ -126,4 +126,15 @@ footer{
     font-weight: 400;
     line-height: normal;
 
+}
+
+.bg-light {
+    background-color: #ede7db !important;
+}
+
+
+.anaheim-title {
+  font-family: "Anaheim", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
 }
