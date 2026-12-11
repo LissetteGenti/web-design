@@ -5,33 +5,33 @@ body{
 }
 
 h1{color: #4D342D;
-text-align: center;
-font-family: Anaheim,Kodchasan,Lato,Antic Didone;
-font-size: 64px;
-font-style: normal;
-font-weight: 700;
-line-height: normal;}
+    text-align: center;
+    font-family: Anaheim,Kodchasan,Lato,Antic Didone;
+    font-size: 64px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;}
 
 
 
 p{color: #4D342D;
-text-align: center;
-font-family: Anaheim,Kodchasan,Lato,Antic Didone;
-font-size: 24px;
-font-style: normal;
-font-weight: 400;
-line-height: normal;}
+    text-align: center;
+    font-family: Anaheim,Kodchasan,Lato,Antic Didone;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;}
 
 
 .bold{color: #EDE7DB;
-text-align: center;
--webkit-text-stroke-width: 1px;
--webkit-text-stroke-color: rgba(0, 0, 0, 0.00);
-font-family: Anaheim,Kodchasan,Lato,Antic Didone;
-font-size: 16px;
-font-style: normal;
-font-weight: 800;
-line-height: normal;}
+    text-align: center;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: rgba(0, 0, 0, 0.00);
+    font-family: Anaheim,Kodchasan,Lato,Antic Didone;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 800;
+    line-height: normal;}
 
 .navbar{
     display: flex;
@@ -116,11 +116,11 @@ footer{
 }
 
 .reflection{
-color: #4D342D;
-font-family: Anaheim;
-font-size: 24px;
-font-style: normal;
-font-weight: 400;
-line-height: normal;
+    color: #4D342D;
+    font-family: Anaheim;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
 
 }
