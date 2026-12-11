@@ -33,6 +33,7 @@ p{color: #4D342D;
     font-weight: 800;
     line-height: normal;}
 
+/*
 .navbar{
     display: flex;
     justify-content: space-between;
@@ -41,6 +42,7 @@ p{color: #4D342D;
     color:#9b9879;
     padding: 15px 30px;
 }
+*/
 
 .nav-links{
     list-style: none;
